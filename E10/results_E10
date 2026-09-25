@@ -1,0 +1,18 @@
+tox = 5 nm (default)
+ID,on  (VDS=0.4V, VGS=1.5V) = 3.024144e-04 A/um
+ID,off (VDS=0.4V, VGS=0V)   = 8.133412e-06 A/um
+VTH = 0.5544 V
+VBR = 0.123 V
+
+
+tox = 9.57nm
+ID,on  (VDS=0.4V, VGS=1.5V) = 1.099087e-04 A/um
+ID,off (VDS=0.4V, VGS=0V)   = 9.296891e-06 A/um
+VTH = 0.9739 V
+VBR = 0.127 V
+
+Qf = 4.56e10 cm^-2
+ID,on  (VDS=0.4V, VGS=1.5V) = 3.152677e-04 A/um
+ID,off (VDS=0.4V, VGS=0V)   = 1.227745e-05 A/um
+VTH =  0.5683 V
+VBR = 0.115 V
