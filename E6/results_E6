@@ -1,0 +1,5 @@
+Highest VGS = 1.5 V
+The code averages g_d over the last 20% of the sweep — the region where the curve has visibly flattened into saturation
+Average gd in saturation (VDS >= 2.40 V) = 2.685445e-04 S/um
+ro = 1/gd (in saturation) = 3.7238 kOhm.um
+
