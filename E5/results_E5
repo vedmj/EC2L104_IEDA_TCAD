@@ -1,0 +1,19 @@
+--- Summary ---
+VDS = 0.05 V: VTH = 0.5319 V, SS = 180.83 mV/dec
+VDS = 0.4 V: VTH = 0.5544 V, SS = 452.27 mV/dec
+
+
+Subthreshold slope (SS) measures how sharply a MOSFET turns off. 
+Below threshold, I_D doesn't drop to zero — it decays exponentially with V_GS (like a diode). 
+SS tells you how many millivolts of gate voltage you need to reduce (or increase) the current by one decade (10×).
+It's reported in mV/decade.
+
+
+A larger SS = softer turn-off = worse — more leakage current, 
+harder to fully switch off, usually from short-channel effects like DIBL (drain-induced barrier lowering) or a floating body.
+
+So the code:
+
+Computes the local slope between every consecutive pair of points (a point-by-point estimate of SS).(From the logarthmic plot)
+Finds the point where this local SS is smallest — i.e., the steepest, most exponential part of the curve
+Fits a line to a small window of points centered on that steepest region, and converts that fitted slope to mV/decade.
