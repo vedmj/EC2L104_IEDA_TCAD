@@ -1,0 +1,12 @@
+Enormal accounts for the extra mobility degradation carriers experience from surface-roughness and phonon scattering
+when confined against the Si/SiO₂ interface by the gate field; removing it lets carriers move with unrealistically high mobility,
+inflating I_D. 
+
+HighFieldSaturation caps carrier drift velocity at v_sat once the lateral channel field becomes large,
+which is essential in a 40 nm device where fields routinely exceed 10⁵ V/cm; removing it lets the model assume velocity keeps rising
+linearly with field (µE), again overestimating I_D, particularly at high V_GS where the field is strongest. 
+
+
+Both models exist to correctly capture short-channel mobility degradation — omitting either produces a curve that looks like
+an idealized long-channel device rather than the real 65 nm-node transistor being simulated.
+
