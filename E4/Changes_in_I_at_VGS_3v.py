@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 
 # ---------- Load data ----------
-csv_path = r"C:\Users\vedmj\Documents\ec2l104_TCAD\E4\data.csv"
+csv_path = r"E4\data.csv"
 df = pd.read_csv(csv_path)
 
 nodes = {
