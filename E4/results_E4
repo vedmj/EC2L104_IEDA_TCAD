@@ -1,0 +1,16 @@
+No interface refinement: ID at VGS = 3V -> 0.00115997 A/um
+1 nm interface refinement: ID at VGS = 3V -> 0.00114190 A/um
+0.3 nm interface refinement: ID at VGS = 3V -> 0.00113147 A/um
+
+--- Percentage change in ID at VGS = 3V ---
+No interface refinement  ->  1 nm interface refinement: -1.557%
+1 nm interface refinement  ->  0.3 nm interface refinement: -0.913%
+
+Overall change (coarsest -> finest): -2.456%
+
+
+
+The purpose of a mesh convergence study is to keep refining until the solution stops changing appreciably — once further refinement produces only a small, diminishing change in the result, the mesh is considered converged and any finer mesh would only add computation time without meaningfully improving accuracy.
+
+The 0.3 nm interface-refined mesh is considered converged, since refining from 1 nm to 0.3 nm changed I_D at V_GS = 3 V by only 0.92%, compared to a 1.56% change when refinement was first introduced — indicating the solution is approaching mesh-independence rather than continuing .
+
